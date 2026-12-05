@@ -8,7 +8,9 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout Code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
             - name: say hello
               run: echo "Hello, Self!"
+            - name: gain
+              run: echo "yeah! Moving on to the next step"
 
