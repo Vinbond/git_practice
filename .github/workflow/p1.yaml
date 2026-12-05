@@ -10,11 +10,10 @@ jobs:
   checkout:
     runs-on: ubuntu-latest
     steps:
-     - name: Checkout code
-       uses: actions/checkout@v4
-       with:
-        ref: ${{ github.event.inputs.branch }}
+       steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
 
-     - name: List files
-       run: ls -lart
+      - name: List files
+        run: ls -l
         
