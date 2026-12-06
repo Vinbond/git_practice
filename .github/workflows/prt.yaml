@@ -17,7 +17,7 @@ jobs:
           - name: Login to Docker Hub
             uses: docker/login-action@v4
             with:
-              username: ${{ secrets.DOCKERHUB_USERNAME }}
+              username: ${{ secrets.DOCKER_USERNAME }}
               password: ${{ secrets.DOCKERHUB_TOKEN_p }}
 
       # Step 3: Setup Docker Buildx
@@ -30,5 +30,5 @@ jobs:
             with:
              context: .
              push: true
-             tags: ${{ secrets.DOCKERHUB_USERNAME }}/simple-html-app:v1
+             tags: ${{ secrets.DOCKER_USERNAME }}/simple-html-app:v1
              
