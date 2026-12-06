@@ -31,3 +31,4 @@ jobs:
              context: .
              push: true
              tags: ${{ secrets.vinbond }}/simple-html-app:v1
+             
