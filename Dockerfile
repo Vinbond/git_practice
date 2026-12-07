@@ -1,6 +1,6 @@
 FROM nginx:latest
 
-COPY home.html /usr/share/nginx/html/home.html
+COPY home.html /usr/share/nginx/home.html
 
 EXPOSE 80
 
